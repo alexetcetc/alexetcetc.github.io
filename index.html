@@ -36,6 +36,8 @@
 </head>
 <body>
 
+<main class="layout">
+<div class="text">
 <h1>hello</h1>
 
 <p>i'm <a href="https://www.linkedin.com/in/barrettalexander/" target="_blank" class="contact-trigger">alex barrett</a>.</p>
@@ -43,6 +45,12 @@
 <p>i grew up in vancouver, canada. i live in the upper west side of new york city.</p>
 
 <p>i really enjoy <button type="button" class="contact-trigger" id="open-contact">hearing from</button> people i used to know or haven't talked to in a while.</p>
+</div>
+<!-- Starts muted (browsers block autoplay with sound); controls let people unmute. -->
+<video class="clip" src="assets/crows.mp4" poster="assets/crows-poster.jpg"
+       autoplay muted loop playsinline controls preload="metadata"
+       aria-label="Crows flying over a parking lot at night"></video>
+</main>
 
 <dialog id="contact">
   <form id="contact-form" action="https://formspree.io/f/xrpgvndr" method="POST">

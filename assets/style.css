@@ -20,6 +20,30 @@ h1 {
   font-style: italic; /* the one small touch — a tilt, not a costume change */
 }
 
+/* Video: stacked under the text on narrow screens, a right-hand column on wide ones */
+
+.clip {
+  display: block;
+  width: 100%;
+  max-width: 28em;
+  aspect-ratio: 1; /* square source; reserves space before it loads */
+  border-radius: 4px;
+  background: #16150F;
+}
+
+@media (min-width: 50em) {
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 24em);
+    gap: 3em;
+    align-items: start;
+  }
+
+  .clip {
+    margin-top: 1.14em; /* lines the top up with "hello" (h1 default margin, 0.67 × 1.7em) */
+  }
+}
+
 /* Contact modal */
 
 .contact-trigger {
